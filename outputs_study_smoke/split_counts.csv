@@ -1,0 +1,9 @@
+﻿class_name,train,val,test
+climbing,80,20,195
+jumping,80,20,195
+riding_a_bike,80,20,193
+riding_a_horse,80,20,196
+rowing_a_boat,80,20,85
+running,80,20,151
+shooting_an_arrow,80,20,114
+throwing_frisby,80,20,102

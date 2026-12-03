@@ -1,0 +1,17 @@
+﻿check,issue_count
+missing,0
+target_en_mismatch,0
+target_ko_mismatch,0
+source_class_mismatch,0
+path_id_mismatch,0
+path_split_mismatch,0
+group_format_mismatch,0
+original_split_mismatch,0
+missing_file,0
+duplicate_image_id,0
+duplicate_image_path,0
+duplicate_source_filename,0
+duplicate_group_id,0
+group_cross_split,0
+group_cross_class,0
+unlisted_images,0

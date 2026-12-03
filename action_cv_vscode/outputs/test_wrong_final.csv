@@ -1,0 +1,114 @@
+image_id,image_path,split,target_id,class_name,class_name_ko,source_filename,original_split,group_id,width,height,file_size_bytes,aspect,min_side,pred,conf
+s40_005f932a385e8666e04e,images/test/s40_005f932a385e8666e04e.jpg,test,7,throwing_frisby,프리스비 던지기,throwing_frisby_199.jpg,test,group_s40_005f932a385e8666e04e,846,600,161415,1.41,600,jumping,0.46984923
+s40_0600313a5b0fbf1b9dbb,images/test/s40_0600313a5b0fbf1b9dbb.jpg,test,5,running,달리기,running_187.jpg,test,group_s40_0600313a5b0fbf1b9dbb,427,300,60201,1.4233333333333333,300,throwing_frisby,0.872501
+s40_0af6bf17fc6d5fad6f63,images/test/s40_0af6bf17fc6d5fad6f63.jpg,test,6,shooting_an_arrow,활쏘기,shooting_an_arrow_038.jpg,test,group_s40_0af6bf17fc6d5fad6f63,400,300,77273,1.3333333333333333,300,jumping,0.42286533
+s40_0f5595af506eed7390dc,images/test/s40_0f5595af506eed7390dc.jpg,test,5,running,달리기,running_116.jpg,test,group_s40_0f5595af506eed7390dc,599,400,111364,1.4975,400,throwing_frisby,0.39241812
+s40_123687646a2015239913,images/test/s40_123687646a2015239913.jpg,test,5,running,달리기,running_122.jpg,test,group_s40_123687646a2015239913,400,300,68131,1.3333333333333333,300,throwing_frisby,0.5714597
+s40_146d4a4855523ed859c1,images/test/s40_146d4a4855523ed859c1.jpg,test,5,running,달리기,running_059.jpg,test,group_s40_146d4a4855523ed859c1,444,300,66242,1.48,300,throwing_frisby,0.40812334
+s40_1816f94dcc224e7cae8c,images/test/s40_1816f94dcc224e7cae8c.jpg,test,4,rowing_a_boat,보트 노 젓기,rowing_a_boat_038.jpg,test,group_s40_1816f94dcc224e7cae8c,534,400,107948,1.335,400,jumping,0.49622405
+s40_18918259e72755a1c107,images/test/s40_18918259e72755a1c107.jpg,test,1,jumping,점프,jumping_200.jpg,test,group_s40_18918259e72755a1c107,400,410,47998,0.975609756097561,400,climbing,0.45591703
+s40_1936168e729872ea3cea,images/test/s40_1936168e729872ea3cea.jpg,test,1,jumping,점프,jumping_176.jpg,test,group_s40_1936168e729872ea3cea,300,451,106965,0.6651884700665188,300,throwing_frisby,0.31540385
+s40_1f059aedf05fea1d445b,images/test/s40_1f059aedf05fea1d445b.jpg,test,5,running,달리기,running_038.jpg,test,group_s40_1f059aedf05fea1d445b,450,300,65274,1.5,300,rowing_a_boat,0.5058217
+s40_23feade6967c882d1b3e,images/test/s40_23feade6967c882d1b3e.jpg,test,7,throwing_frisby,프리스비 던지기,throwing_frisby_072.jpg,test,group_s40_23feade6967c882d1b3e,534,400,127473,1.335,400,shooting_an_arrow,0.27148592
+s40_2448027f60db3e17fdd2,images/test/s40_2448027f60db3e17fdd2.jpg,test,5,running,달리기,running_228.jpg,test,group_s40_2448027f60db3e17fdd2,400,496,79537,0.8064516129032258,400,throwing_frisby,0.254877
+s40_2725ba59e08f1dae5944,images/test/s40_2725ba59e08f1dae5944.jpg,test,2,riding_a_bike,자전거 타기,riding_a_bike_170.jpg,test,group_s40_2725ba59e08f1dae5944,821,600,211718,1.3683333333333334,600,climbing,0.481935
+s40_272de970b1f8706fd4b9,images/test/s40_272de970b1f8706fd4b9.jpg,test,5,running,달리기,running_245.jpg,test,group_s40_272de970b1f8706fd4b9,668,500,97714,1.336,500,jumping,0.37710914
+s40_27643f7d5fc1d94ef9f0,images/test/s40_27643f7d5fc1d94ef9f0.jpg,test,5,running,달리기,running_179.jpg,test,group_s40_27643f7d5fc1d94ef9f0,801,600,82297,1.335,600,jumping,0.4935244
+s40_2809e850fe5d856e00ba,images/test/s40_2809e850fe5d856e00ba.jpg,test,7,throwing_frisby,프리스비 던지기,throwing_frisby_133.jpg,test,group_s40_2809e850fe5d856e00ba,600,806,137219,0.7444168734491315,600,running,0.46319228
+s40_28e977f3483c934342db,images/test/s40_28e977f3483c934342db.jpg,test,7,throwing_frisby,프리스비 던지기,throwing_frisby_025.jpg,test,group_s40_28e977f3483c934342db,600,400,75080,1.5,400,running,0.4929774
+s40_2a8dbbc0171146262ddf,images/test/s40_2a8dbbc0171146262ddf.jpg,test,5,running,달리기,running_143.jpg,test,group_s40_2a8dbbc0171146262ddf,452,300,78924,1.5066666666666666,300,jumping,0.3732324
+s40_2c398cb89f28e79032ea,images/test/s40_2c398cb89f28e79032ea.jpg,test,1,jumping,점프,jumping_021.jpg,test,group_s40_2c398cb89f28e79032ea,300,451,87594,0.6651884700665188,300,climbing,0.2816121
+s40_30844d957291562a0dd4,images/test/s40_30844d957291562a0dd4.jpg,test,5,running,달리기,running_246.jpg,test,group_s40_30844d957291562a0dd4,200,232,30238,0.8620689655172413,200,throwing_frisby,0.39955246
+s40_308b31a58f7cfb7f99d9,images/test/s40_308b31a58f7cfb7f99d9.jpg,test,6,shooting_an_arrow,활쏘기,shooting_an_arrow_022.jpg,test,group_s40_308b31a58f7cfb7f99d9,451,300,37741,1.5033333333333334,300,rowing_a_boat,0.4739694
+s40_3093255b8e7a34753940,images/test/s40_3093255b8e7a34753940.jpg,test,6,shooting_an_arrow,활쏘기,shooting_an_arrow_203.jpg,test,group_s40_3093255b8e7a34753940,624,600,97538,1.04,600,jumping,0.44493714
+s40_30aaedd7773aa5621508,images/test/s40_30aaedd7773aa5621508.jpg,test,5,running,달리기,running_195.jpg,test,group_s40_30aaedd7773aa5621508,500,500,103688,1.0,500,throwing_frisby,0.67472917
+s40_32d662ddb35ab2b2004d,images/test/s40_32d662ddb35ab2b2004d.jpg,test,1,jumping,점프,jumping_206.jpg,test,group_s40_32d662ddb35ab2b2004d,300,451,49168,0.6651884700665188,300,throwing_frisby,0.73832035
+s40_33e275097f534495605f,images/test/s40_33e275097f534495605f.jpg,test,0,climbing,등반,climbing_196.jpg,test,group_s40_33e275097f534495605f,300,400,65367,0.75,300,jumping,0.41892844
+s40_383f06b1d63e7ff533ea,images/test/s40_383f06b1d63e7ff533ea.jpg,test,5,running,달리기,running_140.jpg,test,group_s40_383f06b1d63e7ff533ea,451,300,67309,1.5033333333333334,300,climbing,0.34897506
+s40_4125703f2b97f185e5c9,images/test/s40_4125703f2b97f185e5c9.jpg,test,5,running,달리기,running_097.jpg,test,group_s40_4125703f2b97f185e5c9,300,339,40142,0.8849557522123894,300,jumping,0.34015256
+s40_47346475f84a3b43a1e5,images/test/s40_47346475f84a3b43a1e5.jpg,test,1,jumping,점프,jumping_103.jpg,test,group_s40_47346475f84a3b43a1e5,600,800,184833,0.75,600,running,0.42283106
+s40_47ab0ef335477b644df6,images/test/s40_47ab0ef335477b644df6.jpg,test,0,climbing,등반,climbing_048.jpg,test,group_s40_47ab0ef335477b644df6,400,300,57123,1.3333333333333333,300,jumping,0.40737033
+s40_4ab56090b1e8bfe771ba,images/test/s40_4ab56090b1e8bfe771ba.jpg,test,1,jumping,점프,jumping_034.jpg,test,group_s40_4ab56090b1e8bfe771ba,600,926,218539,0.6479481641468683,600,climbing,0.46458998
+s40_4d24531b5662c5dd3796,images/test/s40_4d24531b5662c5dd3796.jpg,test,5,running,달리기,running_032.jpg,test,group_s40_4d24531b5662c5dd3796,801,600,139720,1.335,600,jumping,0.52653086
+s40_4e0cb0d3efa592361598,images/test/s40_4e0cb0d3efa592361598.jpg,test,5,running,달리기,running_074.jpg,test,group_s40_4e0cb0d3efa592361598,300,200,29479,1.5,200,jumping,0.3181794
+s40_505012388e70df7c6b25,images/test/s40_505012388e70df7c6b25.jpg,test,5,running,달리기,running_154.jpg,test,group_s40_505012388e70df7c6b25,451,300,89130,1.5033333333333334,300,throwing_frisby,0.40269458
+s40_51a4712f87bc6258f60c,images/test/s40_51a4712f87bc6258f60c.jpg,test,5,running,달리기,running_131.jpg,test,group_s40_51a4712f87bc6258f60c,300,451,85983,0.6651884700665188,300,jumping,0.6675988
+s40_53238c4b59f4d37d9e92,images/test/s40_53238c4b59f4d37d9e92.jpg,test,6,shooting_an_arrow,활쏘기,shooting_an_arrow_184.jpg,test,group_s40_53238c4b59f4d37d9e92,800,600,153465,1.3333333333333333,600,climbing,0.6350435
+s40_56f347655ec3779c3170,images/test/s40_56f347655ec3779c3170.jpg,test,7,throwing_frisby,프리스비 던지기,throwing_frisby_152.jpg,test,group_s40_56f347655ec3779c3170,752,500,116468,1.504,500,jumping,0.4089641
+s40_57f02519948325c3c5bc,images/test/s40_57f02519948325c3c5bc.jpg,test,6,shooting_an_arrow,활쏘기,shooting_an_arrow_199.jpg,test,group_s40_57f02519948325c3c5bc,400,300,74279,1.3333333333333333,300,throwing_frisby,0.21277909
+s40_584b0181abf188872f86,images/test/s40_584b0181abf188872f86.jpg,test,1,jumping,점프,jumping_217.jpg,test,group_s40_584b0181abf188872f86,500,721,116991,0.6934812760055479,500,climbing,0.49952444
+s40_5915c69c88e7a2853d6e,images/test/s40_5915c69c88e7a2853d6e.jpg,test,4,rowing_a_boat,보트 노 젓기,rowing_a_boat_182.jpg,test,group_s40_5915c69c88e7a2853d6e,800,600,161869,1.3333333333333333,600,jumping,0.2935235
+s40_5d7b485cd7a18c8dc007,images/test/s40_5d7b485cd7a18c8dc007.jpg,test,7,throwing_frisby,프리스비 던지기,throwing_frisby_130.jpg,test,group_s40_5d7b485cd7a18c8dc007,300,200,22223,1.5,200,running,0.6728749
+s40_5d98428dbf89b1970870,images/test/s40_5d98428dbf89b1970870.jpg,test,1,jumping,점프,jumping_047.jpg,test,group_s40_5d98428dbf89b1970870,300,400,66355,0.75,300,running,0.43902528
+s40_5fa2bc71efcb604e9f3f,images/test/s40_5fa2bc71efcb604e9f3f.jpg,test,5,running,달리기,running_083.jpg,test,group_s40_5fa2bc71efcb604e9f3f,472,300,45904,1.5733333333333333,300,jumping,0.38905343
+s40_611071d1dfe13bc5f89b,images/test/s40_611071d1dfe13bc5f89b.jpg,test,5,running,달리기,running_013.jpg,test,group_s40_611071d1dfe13bc5f89b,478,300,44263,1.5933333333333333,300,jumping,0.47118202
+s40_61b5443e297017785f4a,images/test/s40_61b5443e297017785f4a.jpg,test,7,throwing_frisby,프리스비 던지기,throwing_frisby_022.jpg,test,group_s40_61b5443e297017785f4a,400,300,57458,1.3333333333333333,300,jumping,0.3746718
+s40_6652dc104bf49509352e,images/test/s40_6652dc104bf49509352e.jpg,test,5,running,달리기,running_170.jpg,test,group_s40_6652dc104bf49509352e,500,500,96204,1.0,500,throwing_frisby,0.38628492
+s40_6d87786a2456f842f226,images/test/s40_6d87786a2456f842f226.jpg,test,5,running,달리기,running_217.jpg,test,group_s40_6d87786a2456f842f226,600,880,187279,0.6818181818181818,600,throwing_frisby,0.45949608
+s40_70ab492f0aa015679d09,images/test/s40_70ab492f0aa015679d09.jpg,test,7,throwing_frisby,프리스비 던지기,throwing_frisby_141.jpg,test,group_s40_70ab492f0aa015679d09,400,300,49671,1.3333333333333333,300,jumping,0.5318952
+s40_73a79344e466ffb7a446,images/test/s40_73a79344e466ffb7a446.jpg,test,1,jumping,점프,jumping_222.jpg,test,group_s40_73a79344e466ffb7a446,451,300,55899,1.5033333333333334,300,shooting_an_arrow,0.44939473
+s40_73f54f2758f075881348,images/test/s40_73f54f2758f075881348.jpg,test,1,jumping,점프,jumping_140.jpg,test,group_s40_73f54f2758f075881348,397,300,78020,1.3233333333333333,300,throwing_frisby,0.7874966
+s40_75c3ebda8ebfc3519e05,images/test/s40_75c3ebda8ebfc3519e05.jpg,test,1,jumping,점프,jumping_177.jpg,test,group_s40_75c3ebda8ebfc3519e05,300,477,91024,0.6289308176100629,300,throwing_frisby,0.48017356
+s40_769fe6de3b0f6be4bca5,images/test/s40_769fe6de3b0f6be4bca5.jpg,test,6,shooting_an_arrow,활쏘기,shooting_an_arrow_083.jpg,test,group_s40_769fe6de3b0f6be4bca5,300,451,63635,0.6651884700665188,300,throwing_frisby,0.6352473
+s40_7929bdaf455c017b4d6f,images/test/s40_7929bdaf455c017b4d6f.jpg,test,5,running,달리기,running_147.jpg,test,group_s40_7929bdaf455c017b4d6f,601,400,104571,1.5025,400,riding_a_horse,0.3596516
+s40_845f5d8d0b810037aedb,images/test/s40_845f5d8d0b810037aedb.jpg,test,1,jumping,점프,jumping_153.jpg,test,group_s40_845f5d8d0b810037aedb,300,400,58664,0.75,300,running,0.48562717
+s40_87933ec3ccc25bfc5d20,images/test/s40_87933ec3ccc25bfc5d20.jpg,test,2,riding_a_bike,자전거 타기,riding_a_bike_176.jpg,test,group_s40_87933ec3ccc25bfc5d20,801,500,110096,1.602,500,climbing,0.55682594
+s40_8d771fbbcafd65b69a27,images/test/s40_8d771fbbcafd65b69a27.jpg,test,5,running,달리기,running_077.jpg,test,group_s40_8d771fbbcafd65b69a27,400,300,51438,1.3333333333333333,300,throwing_frisby,0.39396742
+s40_91e08f7f700cbba72d7b,images/test/s40_91e08f7f700cbba72d7b.jpg,test,1,jumping,점프,jumping_161.jpg,test,group_s40_91e08f7f700cbba72d7b,400,600,125561,0.6666666666666666,400,running,0.6212557
+s40_940457af178156750e94,images/test/s40_940457af178156750e94.jpg,test,4,rowing_a_boat,보트 노 젓기,rowing_a_boat_098.jpg,test,group_s40_940457af178156750e94,400,429,76206,0.9324009324009324,400,running,0.34743795
+s40_94f42f104f5461d1cf35,images/test/s40_94f42f104f5461d1cf35.jpg,test,5,running,달리기,running_133.jpg,test,group_s40_94f42f104f5461d1cf35,800,500,144021,1.6,500,throwing_frisby,0.42359796
+s40_966b06aebe71ca7a5e9c,images/test/s40_966b06aebe71ca7a5e9c.jpg,test,7,throwing_frisby,프리스비 던지기,throwing_frisby_023.jpg,test,group_s40_966b06aebe71ca7a5e9c,298,200,35709,1.49,200,jumping,0.41917756
+s40_983b4e950e15bca824d5,images/test/s40_983b4e950e15bca824d5.jpg,test,5,running,달리기,running_238.jpg,test,group_s40_983b4e950e15bca824d5,300,374,42193,0.8021390374331551,300,jumping,0.6822824
+s40_9b7b8fab585d7c1ff269,images/test/s40_9b7b8fab585d7c1ff269.jpg,test,2,riding_a_bike,자전거 타기,riding_a_bike_193.jpg,test,group_s40_9b7b8fab585d7c1ff269,350,300,69862,1.1666666666666667,300,riding_a_horse,0.3645326
+s40_9c79b03f73ef5aa9893f,images/test/s40_9c79b03f73ef5aa9893f.jpg,test,7,throwing_frisby,프리스비 던지기,throwing_frisby_032.jpg,test,group_s40_9c79b03f73ef5aa9893f,285,200,15022,1.425,200,running,0.45793414
+s40_9d7100b1c2055886616d,images/test/s40_9d7100b1c2055886616d.jpg,test,7,throwing_frisby,프리스비 던지기,throwing_frisby_040.jpg,test,group_s40_9d7100b1c2055886616d,349,200,23029,1.745,200,riding_a_horse,0.20117627
+s40_9fb562a01ce2f01ce33f,images/test/s40_9fb562a01ce2f01ce33f.jpg,test,1,jumping,점프,jumping_027.jpg,test,group_s40_9fb562a01ce2f01ce33f,451,300,70833,1.5033333333333334,300,climbing,0.3862398
+s40_a05cfe22b1fa9e3a2b69,images/test/s40_a05cfe22b1fa9e3a2b69.jpg,test,7,throwing_frisby,프리스비 던지기,throwing_frisby_143.jpg,test,group_s40_a05cfe22b1fa9e3a2b69,534,400,45061,1.335,400,running,0.6543857
+s40_a44f36fddc6d2973b589,images/test/s40_a44f36fddc6d2973b589.jpg,test,7,throwing_frisby,프리스비 던지기,throwing_frisby_073.jpg,test,group_s40_a44f36fddc6d2973b589,500,639,88707,0.7824726134585289,500,running,0.61211115
+s40_a4dc5ce5a0414c15a60f,images/test/s40_a4dc5ce5a0414c15a60f.jpg,test,5,running,달리기,running_194.jpg,test,group_s40_a4dc5ce5a0414c15a60f,450,300,55596,1.5,300,throwing_frisby,0.28560814
+s40_a813365491adbeaf91de,images/test/s40_a813365491adbeaf91de.jpg,test,1,jumping,점프,jumping_145.jpg,test,group_s40_a813365491adbeaf91de,300,452,69554,0.6637168141592921,300,running,0.5993128
+s40_ab5a834e03e3932f8565,images/test/s40_ab5a834e03e3932f8565.jpg,test,1,jumping,점프,jumping_251.jpg,test,group_s40_ab5a834e03e3932f8565,200,302,28472,0.6622516556291391,200,running,0.6516023
+s40_abedc2e3a65e074ae660,images/test/s40_abedc2e3a65e074ae660.jpg,test,5,running,달리기,running_024.jpg,test,group_s40_abedc2e3a65e074ae660,500,750,103015,0.6666666666666666,500,throwing_frisby,0.83416736
+s40_b0c2d2e01760a40717cb,images/test/s40_b0c2d2e01760a40717cb.jpg,test,1,jumping,점프,jumping_250.jpg,test,group_s40_b0c2d2e01760a40717cb,400,466,97517,0.8583690987124464,400,throwing_frisby,0.28893167
+s40_b2a45e07d7f862256aed,images/test/s40_b2a45e07d7f862256aed.jpg,test,5,running,달리기,running_224.jpg,test,group_s40_b2a45e07d7f862256aed,600,797,117559,0.7528230865746549,600,jumping,0.621332
+s40_b3fd495cff8ae5c0a80a,images/test/s40_b3fd495cff8ae5c0a80a.jpg,test,1,jumping,점프,jumping_186.jpg,test,group_s40_b3fd495cff8ae5c0a80a,900,600,331886,1.5,600,running,0.37953278
+s40_b467a9e014ae8cbf218d,images/test/s40_b467a9e014ae8cbf218d.jpg,test,5,running,달리기,running_033.jpg,test,group_s40_b467a9e014ae8cbf218d,400,463,53600,0.8639308855291576,400,throwing_frisby,0.821353
+s40_b5a135cd797d0cce6f04,images/test/s40_b5a135cd797d0cce6f04.jpg,test,1,jumping,점프,jumping_256.jpg,test,group_s40_b5a135cd797d0cce6f04,452,300,66424,1.5066666666666666,300,running,0.26970646
+s40_b5c497ad0a70260da582,images/test/s40_b5c497ad0a70260da582.jpg,test,2,riding_a_bike,자전거 타기,riding_a_bike_187.jpg,test,group_s40_b5c497ad0a70260da582,451,300,62642,1.5033333333333334,300,jumping,0.29865423
+s40_b62a98678180d7b94531,images/test/s40_b62a98678180d7b94531.jpg,test,1,jumping,점프,jumping_269.jpg,test,group_s40_b62a98678180d7b94531,400,300,65386,1.3333333333333333,300,running,0.5899296
+s40_b645a0632a0ff9c18417,images/test/s40_b645a0632a0ff9c18417.jpg,test,4,rowing_a_boat,보트 노 젓기,rowing_a_boat_007.jpg,test,group_s40_b645a0632a0ff9c18417,300,411,58831,0.7299270072992701,300,running,0.33638155
+s40_bd2a9f38903f70eba894,images/test/s40_bd2a9f38903f70eba894.jpg,test,1,jumping,점프,jumping_191.jpg,test,group_s40_bd2a9f38903f70eba894,300,404,44607,0.7425742574257426,300,running,0.5089058
+s40_be63427331a1e286a067,images/test/s40_be63427331a1e286a067.jpg,test,5,running,달리기,running_200.jpg,test,group_s40_be63427331a1e286a067,600,832,114218,0.7211538461538461,600,throwing_frisby,0.27139145
+s40_bf23a537847beaa43731,images/test/s40_bf23a537847beaa43731.jpg,test,7,throwing_frisby,프리스비 던지기,throwing_frisby_013.jpg,test,group_s40_bf23a537847beaa43731,268,200,22933,1.34,200,jumping,0.3558227
+s40_c0836a8c57ba89e73c34,images/test/s40_c0836a8c57ba89e73c34.jpg,test,5,running,달리기,running_037.jpg,test,group_s40_c0836a8c57ba89e73c34,300,400,55247,0.75,300,throwing_frisby,0.5855091
+s40_c0b4fc7013ce1da8c669,images/test/s40_c0b4fc7013ce1da8c669.jpg,test,5,running,달리기,running_078.jpg,test,group_s40_c0b4fc7013ce1da8c669,451,300,36364,1.5033333333333334,300,jumping,0.40093586
+s40_ca7ab8e14b30f790812e,images/test/s40_ca7ab8e14b30f790812e.jpg,test,0,climbing,등반,climbing_009.jpg,test,group_s40_ca7ab8e14b30f790812e,500,500,174025,1.0,500,jumping,0.31971303
+s40_cbad213ae394c91d155c,images/test/s40_cbad213ae394c91d155c.jpg,test,5,running,달리기,running_109.jpg,test,group_s40_cbad213ae394c91d155c,432,300,68994,1.44,300,throwing_frisby,0.47575396
+s40_cf0a5b333f0de8a5dc2b,images/test/s40_cf0a5b333f0de8a5dc2b.jpg,test,1,jumping,점프,jumping_180.jpg,test,group_s40_cf0a5b333f0de8a5dc2b,400,429,77109,0.9324009324009324,400,throwing_frisby,0.70624816
+s40_d3c5cd6ecfe34c2e9c70,images/test/s40_d3c5cd6ecfe34c2e9c70.jpg,test,1,jumping,점프,jumping_276.jpg,test,group_s40_d3c5cd6ecfe34c2e9c70,400,300,48937,1.3333333333333333,300,throwing_frisby,0.43987924
+s40_d44d58211999d7cae0c0,images/test/s40_d44d58211999d7cae0c0.jpg,test,1,jumping,점프,jumping_114.jpg,test,group_s40_d44d58211999d7cae0c0,451,300,76644,1.5033333333333334,300,running,0.5295474
+s40_d5abbf586f080a8f3e1d,images/test/s40_d5abbf586f080a8f3e1d.jpg,test,1,jumping,점프,jumping_127.jpg,test,group_s40_d5abbf586f080a8f3e1d,400,603,87751,0.6633499170812603,400,running,0.40375304
+s40_df1d0c6c4ae07b65c17d,images/test/s40_df1d0c6c4ae07b65c17d.jpg,test,0,climbing,등반,climbing_206.jpg,test,group_s40_df1d0c6c4ae07b65c17d,356,200,39870,1.78,200,running,0.21450093
+s40_dfc15fee212e003b3be8,images/test/s40_dfc15fee212e003b3be8.jpg,test,5,running,달리기,running_046.jpg,test,group_s40_dfc15fee212e003b3be8,452,300,46912,1.5066666666666666,300,jumping,0.4043376
+s40_e067c1dfd1e1b4d07fa1,images/test/s40_e067c1dfd1e1b4d07fa1.jpg,test,7,throwing_frisby,프리스비 던지기,throwing_frisby_087.jpg,test,group_s40_e067c1dfd1e1b4d07fa1,500,400,62445,1.25,400,running,0.36870423
+s40_e1ee11f6987deceb351e,images/test/s40_e1ee11f6987deceb351e.jpg,test,3,riding_a_horse,승마,riding_a_horse_168.jpg,test,group_s40_e1ee11f6987deceb351e,300,451,92637,0.6651884700665188,300,jumping,0.33209413
+s40_e1f9ce1a773e890500c3,images/test/s40_e1f9ce1a773e890500c3.jpg,test,1,jumping,점프,jumping_166.jpg,test,group_s40_e1f9ce1a773e890500c3,300,448,87164,0.6696428571428571,300,climbing,0.33331445
+s40_e2edbf793bb0805b922f,images/test/s40_e2edbf793bb0805b922f.jpg,test,1,jumping,점프,jumping_204.jpg,test,group_s40_e2edbf793bb0805b922f,400,534,51937,0.7490636704119851,400,running,0.49704385
+s40_e5bd1578c79417d36e69,images/test/s40_e5bd1578c79417d36e69.jpg,test,1,jumping,점프,jumping_262.jpg,test,group_s40_e5bd1578c79417d36e69,282,200,31509,1.41,200,running,0.34341016
+s40_e60ab5e7ca3948ce0fda,images/test/s40_e60ab5e7ca3948ce0fda.jpg,test,5,running,달리기,running_086.jpg,test,group_s40_e60ab5e7ca3948ce0fda,400,460,92033,0.8695652173913043,400,throwing_frisby,0.39448372
+s40_e8d02eb0c4b5801bc4e0,images/test/s40_e8d02eb0c4b5801bc4e0.jpg,test,6,shooting_an_arrow,활쏘기,shooting_an_arrow_043.jpg,test,group_s40_e8d02eb0c4b5801bc4e0,400,300,40075,1.3333333333333333,300,throwing_frisby,0.5114409
+s40_e9c757ad6fe0bb445bd5,images/test/s40_e9c757ad6fe0bb445bd5.jpg,test,1,jumping,점프,jumping_003.jpg,test,group_s40_e9c757ad6fe0bb445bd5,300,451,54218,0.6651884700665188,300,throwing_frisby,0.6526572
+s40_e9f4b4d8f64ab9b6ce50,images/test/s40_e9f4b4d8f64ab9b6ce50.jpg,test,1,jumping,점프,jumping_064.jpg,test,group_s40_e9f4b4d8f64ab9b6ce50,400,300,63809,1.3333333333333333,300,riding_a_bike,0.7325812
+s40_ecf8e7a483a349c00c9e,images/test/s40_ecf8e7a483a349c00c9e.jpg,test,7,throwing_frisby,프리스비 던지기,throwing_frisby_096.jpg,test,group_s40_ecf8e7a483a349c00c9e,300,451,46372,0.6651884700665188,300,jumping,0.21661463
+s40_eefb485f6f7942cf33ba,images/test/s40_eefb485f6f7942cf33ba.jpg,test,1,jumping,점프,jumping_239.jpg,test,group_s40_eefb485f6f7942cf33ba,400,487,134413,0.8213552361396304,400,running,0.2694369
+s40_ef01aab2dfb95f776dee,images/test/s40_ef01aab2dfb95f776dee.jpg,test,1,jumping,점프,jumping_236.jpg,test,group_s40_ef01aab2dfb95f776dee,800,600,120852,1.3333333333333333,600,running,0.6235277
+s40_ef03b9c8c9b43b2c9597,images/test/s40_ef03b9c8c9b43b2c9597.jpg,test,6,shooting_an_arrow,활쏘기,shooting_an_arrow_015.jpg,test,group_s40_ef03b9c8c9b43b2c9597,800,600,188997,1.3333333333333333,600,jumping,0.3174168
+s40_f0be8b7ef06299698e1c,images/test/s40_f0be8b7ef06299698e1c.jpg,test,1,jumping,점프,jumping_252.jpg,test,group_s40_f0be8b7ef06299698e1c,300,421,45566,0.7125890736342043,300,running,0.48769844
+s40_f10185f4e36ef4940001,images/test/s40_f10185f4e36ef4940001.jpg,test,6,shooting_an_arrow,활쏘기,shooting_an_arrow_196.jpg,test,group_s40_f10185f4e36ef4940001,801,600,112036,1.335,600,jumping,0.2984924
+s40_f569dca7773bbcceada5,images/test/s40_f569dca7773bbcceada5.jpg,test,5,running,달리기,running_146.jpg,test,group_s40_f569dca7773bbcceada5,500,753,129584,0.6640106241699867,500,climbing,0.34191322
+s40_f632b8c727d4376ef10f,images/test/s40_f632b8c727d4376ef10f.jpg,test,1,jumping,점프,jumping_261.jpg,test,group_s40_f632b8c727d4376ef10f,300,451,86483,0.6651884700665188,300,running,0.4609364
+s40_f6883c09d17489b3b225,images/test/s40_f6883c09d17489b3b225.jpg,test,1,jumping,점프,jumping_077.jpg,test,group_s40_f6883c09d17489b3b225,300,400,50729,0.75,300,running,0.4013987
+s40_f72621db36cb42e1383e,images/test/s40_f72621db36cb42e1383e.jpg,test,5,running,달리기,running_073.jpg,test,group_s40_f72621db36cb42e1383e,400,556,74291,0.7194244604316546,400,throwing_frisby,0.51875114
+s40_f813c1e841f1fa6c27d9,images/test/s40_f813c1e841f1fa6c27d9.jpg,test,7,throwing_frisby,프리스비 던지기,throwing_frisby_165.jpg,test,group_s40_f813c1e841f1fa6c27d9,600,801,123830,0.7490636704119851,600,running,0.82924676
+s40_f871db30ac53389bb68c,images/test/s40_f871db30ac53389bb68c.jpg,test,1,jumping,점프,jumping_282.jpg,test,group_s40_f871db30ac53389bb68c,400,500,89717,0.8,400,throwing_frisby,0.6349064
+s40_ff6a467bb208052b0b69,images/test/s40_ff6a467bb208052b0b69.jpg,test,5,running,달리기,running_186.jpg,test,group_s40_ff6a467bb208052b0b69,757,500,137588,1.514,500,jumping,0.38717678

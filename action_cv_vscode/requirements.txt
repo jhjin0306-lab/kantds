@@ -1,0 +1,9 @@
+# 실행 확인한 버전 (Python 3.13). 이보다 조금 낮은 버전도 대부분 동작합니다.
+torch>=2.2
+torchvision>=0.17
+numpy>=1.26
+pandas>=2.1
+scikit-learn>=1.4
+matplotlib>=3.8
+pillow>=10.0
+ipykernel          # VS Code에서 셀(# %%) 단위로 실행할 때 필요

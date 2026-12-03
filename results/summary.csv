@@ -1,0 +1,4 @@
+﻿method,trainable_params,trainable_ratio(%),lr,epochs,sec_per_epoch,total_train_sec,best_epoch,train_loss@best,val_loss@best,train_acc@best,val_acc@best,val_macro_f1@best,val_correct,bn_changed,device
+scratch,11180616,100.0,{'scratch': 0.001},10,3.97,39.7,7,1.0869,1.6224,0.6047,0.4625,0.4286,74/160,True,NVIDIA GeForce RTX 5060 Laptop GPU
+feature,4104,0.037,{'feature': 0.001},10,3.09,30.9,8,0.2565,0.465,0.9516,0.875,0.8709,140/160,False,NVIDIA GeForce RTX 5060 Laptop GPU
+partial,8397832,75.111,"{'partial_fc': 0.001, 'partial_layer4': 0.0001}",10,3.28,32.8,9,0.0045,0.3387,1.0,0.8938,0.892,143/160,False,NVIDIA GeForce RTX 5060 Laptop GPU

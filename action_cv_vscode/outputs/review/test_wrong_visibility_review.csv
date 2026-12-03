@@ -1,0 +1,114 @@
+no,image_id,source_filename,class_name,pred,width,height,green_ratio,visibility_tag,memo,visible_problem
+1,s40_33e275097f534495605f,climbing_196.jpg,climbing,jumping,300,400,0.0,V,,False
+2,s40_47ab0ef335477b644df6,climbing_048.jpg,climbing,jumping,400,300,0.001953125,V,,False
+3,s40_ca7ab8e14b30f790812e,climbing_009.jpg,climbing,jumping,500,500,0.00054931640625,V,,False
+4,s40_df1d0c6c4ae07b65c17d,climbing_206.jpg,climbing,running,356,200,0.00164794921875,"S,M","벽 위 등반자가 오른쪽 위에 작게, 아래에 구경꾼 10여 명",True
+5,s40_18918259e72755a1c107,jumping_200.jpg,jumping,climbing,400,410,0.0,V,,False
+6,s40_2c398cb89f28e79032ea,jumping_021.jpg,jumping,climbing,300,451,6.103515625e-05,V,,False
+7,s40_4ab56090b1e8bfe771ba,jumping_034.jpg,jumping,climbing,600,926,0.000244140625,V,,False
+8,s40_584b0181abf188872f86,jumping_217.jpg,jumping,climbing,500,721,0.00018310546875,V,,False
+9,s40_9fb562a01ce2f01ce33f,jumping_027.jpg,jumping,climbing,451,300,0.00115966796875,S,"가로로 긴 사진(451×300), 그래피티 벽 앞 사람이 화면 높이의 1/3 남짓",True
+10,s40_e1f9ce1a773e890500c3,jumping_166.jpg,jumping,climbing,300,448,0.085693359375,V,,False
+11,s40_e9f4b4d8f64ab9b6ce50,jumping_064.jpg,jumping,riding_a_bike,400,300,0.0211181640625,S,"골목에서 작게 점프, 왼쪽에 오토바이 바퀴가 크게 보임",True
+12,s40_47346475f84a3b43a1e5,jumping_103.jpg,jumping,running,600,800,0.05645751953125,S,"사람이 화면 높이의 약 1/3, 흔들림(모션 블러)",True
+13,s40_5d98428dbf89b1970870,jumping_047.jpg,jumping,running,300,400,0.10528564453125,V,,False
+14,s40_845f5d8d0b810037aedb,jumping_153.jpg,jumping,running,300,400,0.09820556640625,V,,False
+15,s40_91e08f7f700cbba72d7b,jumping_161.jpg,jumping,running,400,600,0.000732421875,V,,False
+16,s40_a813365491adbeaf91de,jumping_145.jpg,jumping,running,300,452,0.040771484375,V,,False
+17,s40_ab5a834e03e3932f8565,jumping_251.jpg,jumping,running,200,302,0.061767578125,V,,False
+18,s40_b3fd495cff8ae5c0a80a,jumping_186.jpg,jumping,running,900,600,0.0460205078125,"S,M","관중 수십 명 앞, 원 안에서 점프하는 사람이 작음",True
+19,s40_b5a135cd797d0cce6f04,jumping_256.jpg,jumping,running,452,300,0.0,S,"눈 덮인 광장, 사람이 화면 높이의 1/3 미만, 2명",True
+20,s40_b62a98678180d7b94531,jumping_269.jpg,jumping,running,400,300,0.177001953125,S,"가로 사진(400×300), 공원 길 위 사람이 화면 높이의 약 1/4",True
+21,s40_bd2a9f38903f70eba894,jumping_191.jpg,jumping,running,300,404,0.3734130859375,V,,False
+22,s40_d44d58211999d7cae0c0,jumping_114.jpg,jumping,running,451,300,0.03863525390625,M,"거리에서 여러 명이 동시에 점프, 주인공 불분명",True
+23,s40_d5abbf586f080a8f3e1d,jumping_127.jpg,jumping,running,400,603,0.0,V,,False
+24,s40_e2edbf793bb0805b922f,jumping_204.jpg,jumping,running,400,534,0.0,V,,False
+25,s40_e5bd1578c79417d36e69,jumping_262.jpg,jumping,running,282,200,0.00970458984375,V,,False
+26,s40_eefb485f6f7942cf33ba,jumping_239.jpg,jumping,running,400,487,0.10650634765625,V,,False
+27,s40_ef01aab2dfb95f776dee,jumping_236.jpg,jumping,running,800,600,0.00482177734375,O,사람 머리가 사진 위로 잘림,True
+28,s40_f0be8b7ef06299698e1c,jumping_252.jpg,jumping,running,300,421,0.02191162109375,V,,False
+29,s40_f632b8c727d4376ef10f,jumping_261.jpg,jumping,running,300,451,0.03656005859375,S,"숲속 나무 데크, 뒷모습 아이가 화면 높이의 약 1/4",True
+30,s40_f6883c09d17489b3b225,jumping_077.jpg,jumping,running,300,400,0.07415771484375,V,,False
+31,s40_73a79344e466ffb7a446,jumping_222.jpg,jumping,shooting_an_arrow,451,300,0.0,V,,False
+32,s40_1936168e729872ea3cea,jumping_176.jpg,jumping,throwing_frisby,300,451,0.01287841796875,V,,False
+33,s40_32d662ddb35ab2b2004d,jumping_206.jpg,jumping,throwing_frisby,300,451,0.429443359375,V,,False
+34,s40_73f54f2758f075881348,jumping_140.jpg,jumping,throwing_frisby,397,300,0.29925537109375,V,,False
+35,s40_75c3ebda8ebfc3519e05,jumping_177.jpg,jumping,throwing_frisby,300,477,0.10888671875,V,,False
+36,s40_b0c2d2e01760a40717cb,jumping_250.jpg,jumping,throwing_frisby,400,466,0.0675048828125,V,,False
+37,s40_cf0a5b333f0de8a5dc2b,jumping_180.jpg,jumping,throwing_frisby,400,429,0.046875,V,,False
+38,s40_d3c5cd6ecfe34c2e9c70,jumping_276.jpg,jumping,throwing_frisby,400,300,0.129150390625,S,"풀밭에서 아이 2명 뒷모습, 화면 높이의 1/3 남짓",True
+39,s40_e9c757ad6fe0bb445bd5,jumping_003.jpg,jumping,throwing_frisby,300,451,0.0001220703125,V,,False
+40,s40_f871db30ac53389bb68c,jumping_282.jpg,jumping,throwing_frisby,400,500,0.00360107421875,V,,False
+41,s40_2725ba59e08f1dae5944,riding_a_bike_170.jpg,riding_a_bike,climbing,821,600,0.0,"T,O","진흙 튀김에 자전거가 거의 가려짐, 사람 상반신 근접",True
+42,s40_87933ec3ccc25bfc5d20,riding_a_bike_176.jpg,riding_a_bike,climbing,801,500,0.0,"S,T",협곡에서 넘어진 자전거와 사람이 작게,True
+43,s40_b5c497ad0a70260da582,riding_a_bike_187.jpg,riding_a_bike,jumping,451,300,6.103515625e-05,S,"거리에서 자전거 탄 사람이 작게, 정면이라 바퀴가 얇게 보임",True
+44,s40_9b7b8fab585d7c1ff269,riding_a_bike_193.jpg,riding_a_bike,riding_a_horse,350,300,0.0032958984375,V,,False
+45,s40_e1ee11f6987deceb351e,riding_a_horse_168.jpg,riding_a_horse,jumping,300,451,0.34320068359375,"T,O","말 탄 사람 시점 사진: 말은 머리 뒷부분만, 앞사람들 작게",True
+46,s40_1816f94dcc224e7cae8c,rowing_a_boat_038.jpg,rowing_a_boat,jumping,534,400,0.1153564453125,V,,False
+47,s40_5915c69c88e7a2853d6e,rowing_a_boat_182.jpg,rowing_a_boat,jumping,800,600,0.0123291015625,"S,M","보트 여러 척, 사람이 작고 여러 명",True
+48,s40_940457af178156750e94,rowing_a_boat_098.jpg,rowing_a_boat,running,400,429,0.02520751953125,V,,False
+49,s40_b645a0632a0ff9c18417,rowing_a_boat_007.jpg,rowing_a_boat,running,300,411,0.03668212890625,V,,False
+50,s40_383f06b1d63e7ff533ea,running_140.jpg,running,climbing,451,300,0.00103759765625,V,,False
+51,s40_f569dca7773bbcceada5,running_146.jpg,running,climbing,500,753,0.0,V,,False
+52,s40_272de970b1f8706fd4b9,running_245.jpg,running,jumping,668,500,0.00164794921875,S,"가로 사진(668×500), 산 배경 달리는 사람이 화면 높이의 약 1/4",True
+53,s40_27643f7d5fc1d94ef9f0,running_179.jpg,running,jumping,801,600,0.0,V,,False
+54,s40_2a8dbbc0171146262ddf,running_143.jpg,running,jumping,452,300,0.39947509765625,V,,False
+55,s40_4125703f2b97f185e5c9,running_097.jpg,running,jumping,300,339,0.24273681640625,V,,False
+56,s40_4d24531b5662c5dd3796,running_032.jpg,running,jumping,801,600,0.0,V,,False
+57,s40_4e0cb0d3efa592361598,running_074.jpg,running,jumping,300,200,0.02044677734375,S,"시골길 뒷모습, 화면 높이의 1/3 남짓",True
+58,s40_51a4712f87bc6258f60c,running_131.jpg,running,jumping,300,451,0.007568359375,V,,False
+59,s40_5fa2bc71efcb604e9f3f,running_083.jpg,running,jumping,472,300,0.013916015625,S,"가로 사진(472×300), 다리 위 사람이 화면 높이의 약 1/6로 매우 작음",True
+60,s40_611071d1dfe13bc5f89b,running_013.jpg,running,jumping,478,300,0.0,V,,False
+61,s40_983b4e950e15bca824d5,running_238.jpg,running,jumping,300,374,0.0048828125,V,,False
+62,s40_b2a45e07d7f862256aed,running_224.jpg,running,jumping,600,797,0.0,V,,False
+63,s40_c0b4fc7013ce1da8c669,running_078.jpg,running,jumping,451,300,0.0093994140625,S,"해변 뒷모습 아이, 화면 높이의 1/3 남짓",True
+64,s40_dfc15fee212e003b3be8,running_046.jpg,running,jumping,452,300,0.0,O,상반신만 보이고 다리(달리는 자세)가 잘림,True
+65,s40_ff6a467bb208052b0b69,running_186.jpg,running,jumping,757,500,0.0020751953125,V,,False
+66,s40_7929bdaf455c017b4d6f,running_147.jpg,running,riding_a_horse,601,400,0.0,V,,False
+67,s40_1f059aedf05fea1d445b,running_038.jpg,running,rowing_a_boat,450,300,0.0,V,,False
+68,s40_0600313a5b0fbf1b9dbb,running_187.jpg,running,throwing_frisby,427,300,0.4661865234375,V,,False
+69,s40_0f5595af506eed7390dc,running_116.jpg,running,throwing_frisby,599,400,0.40966796875,"S,O","가로 사진(599×400), 울타리 뒤 사람이 화면 높이의 약 1/4",True
+70,s40_123687646a2015239913,running_122.jpg,running,throwing_frisby,400,300,0.00384521484375,O,"철망 너머 뒷모습, 철망에 가려짐",True
+71,s40_146d4a4855523ed859c1,running_059.jpg,running,throwing_frisby,444,300,0.50323486328125,V,,False
+72,s40_2448027f60db3e17fdd2,running_228.jpg,running,throwing_frisby,400,496,0.00048828125,V,,False
+73,s40_30844d957291562a0dd4,running_246.jpg,running,throwing_frisby,200,232,0.27215576171875,V,,False
+74,s40_30aaedd7773aa5621508,running_195.jpg,running,throwing_frisby,500,500,0.037109375,V,,False
+75,s40_505012388e70df7c6b25,running_154.jpg,running,throwing_frisby,451,300,0.00079345703125,S,"공원 잔디 옆 길, 사람이 화면 높이의 1/3 남짓",True
+76,s40_6652dc104bf49509352e,running_170.jpg,running,throwing_frisby,500,500,0.01171875,V,,False
+77,s40_6d87786a2456f842f226,running_217.jpg,running,throwing_frisby,600,880,0.0697021484375,V,,False
+78,s40_8d771fbbcafd65b69a27,running_077.jpg,running,throwing_frisby,400,300,0.29937744140625,V,,False
+79,s40_94f42f104f5461d1cf35,running_133.jpg,running,throwing_frisby,800,500,0.0009765625,S,"바닷가 흙길, 사람이 화면 높이의 1/3 미만",True
+80,s40_a4dc5ce5a0414c15a60f,running_194.jpg,running,throwing_frisby,450,300,0.029052734375,S,"산·운동장 배경, 사람이 화면 높이의 약 1/4",True
+81,s40_abedc2e3a65e074ae660,running_024.jpg,running,throwing_frisby,500,750,0.3038330078125,V,,False
+82,s40_b467a9e014ae8cbf218d,running_033.jpg,running,throwing_frisby,400,463,0.6075439453125,V,,False
+83,s40_be63427331a1e286a067,running_200.jpg,running,throwing_frisby,600,832,0.07208251953125,V,,False
+84,s40_c0836a8c57ba89e73c34,running_037.jpg,running,throwing_frisby,300,400,0.240234375,V,,False
+85,s40_cbad213ae394c91d155c,running_109.jpg,running,throwing_frisby,432,300,0.57147216796875,V,,False
+86,s40_e60ab5e7ca3948ce0fda,running_086.jpg,running,throwing_frisby,400,460,0.31201171875,V,,False
+87,s40_f72621db36cb42e1383e,running_073.jpg,running,throwing_frisby,400,556,0.3880615234375,V,,False
+88,s40_53238c4b59f4d37d9e92,shooting_an_arrow_184.jpg,shooting_an_arrow,climbing,800,600,0.0,V,,False
+89,s40_0af6bf17fc6d5fad6f63,shooting_an_arrow_038.jpg,shooting_an_arrow,jumping,400,300,0.1513671875,T,"활은 보이지만 가늘고, 옆에 사람이 누워 있음",True
+90,s40_3093255b8e7a34753940,shooting_an_arrow_203.jpg,shooting_an_arrow,jumping,624,600,0.00030517578125,"S,T",긴 복도 끝 궁수가 작고 활도 작음,True
+91,s40_ef03b9c8c9b43b2c9597,shooting_an_arrow_015.jpg,shooting_an_arrow,jumping,800,600,0.205810546875,V,,False
+92,s40_f10185f4e36ef4940001,shooting_an_arrow_196.jpg,shooting_an_arrow,jumping,801,600,0.00067138671875,V,,False
+93,s40_308b31a58f7cfb7f99d9,shooting_an_arrow_022.jpg,shooting_an_arrow,rowing_a_boat,451,300,0.000732421875,V,,False
+94,s40_57f02519948325c3c5bc,shooting_an_arrow_199.jpg,shooting_an_arrow,throwing_frisby,400,300,0.00030517578125,T,몸에 가려 활이 거의 안 보임,True
+95,s40_769fe6de3b0f6be4bca5,shooting_an_arrow_083.jpg,shooting_an_arrow,throwing_frisby,300,451,0.21014404296875,V,,False
+96,s40_e8d02eb0c4b5801bc4e0,shooting_an_arrow_043.jpg,shooting_an_arrow,throwing_frisby,400,300,0.0001220703125,"S,T","넓은 잔디밭, 궁수가 화면 높이의 약 1/4이고 활이 거의 안 보임",True
+97,s40_005f932a385e8666e04e,throwing_frisby_199.jpg,throwing_frisby,jumping,846,600,0.2557373046875,V,,False
+98,s40_56f347655ec3779c3170,throwing_frisby_152.jpg,throwing_frisby,jumping,752,500,0.13641357421875,T,원반이 움직여 흐릿하게 작게 보임,True
+99,s40_61b5443e297017785f4a,throwing_frisby_022.jpg,throwing_frisby,jumping,400,300,0.3887939453125,"S,T",뒷모습 여성이 작고 원반이 작게 보임,True
+100,s40_70ab492f0aa015679d09,throwing_frisby_141.jpg,throwing_frisby,jumping,400,300,0.05078125,V,,False
+101,s40_966b06aebe71ca7a5e9c,throwing_frisby_023.jpg,throwing_frisby,jumping,298,200,0.00372314453125,V,,False
+102,s40_bf23a537847beaa43731,throwing_frisby_013.jpg,throwing_frisby,jumping,268,200,0.11614990234375,"S,T","가로 사진(268×200, 원본도 작음), 멀리 있는 사람과 원반이 아주 작음",True
+103,s40_ecf8e7a483a349c00c9e,throwing_frisby_096.jpg,throwing_frisby,jumping,300,451,0.000244140625,V,,False
+104,s40_9d7100b1c2055886616d,throwing_frisby_040.jpg,throwing_frisby,riding_a_horse,349,200,0.03436279296875,V,,False
+105,s40_2809e850fe5d856e00ba,throwing_frisby_133.jpg,throwing_frisby,running,600,806,0.07684326171875,V,,False
+106,s40_28e977f3483c934342db,throwing_frisby_025.jpg,throwing_frisby,running,600,400,0.02471923828125,"T,M","농구장에서 아이 4명, 원반이 작음",True
+107,s40_5d7b485cd7a18c8dc007,throwing_frisby_130.jpg,throwing_frisby,running,300,200,0.015869140625,V,,False
+108,s40_9c79b03f73ef5aa9893f,throwing_frisby_032.jpg,throwing_frisby,running,285,200,0.5513916015625,V,,False
+109,s40_a05cfe22b1fa9e3a2b69,throwing_frisby_143.jpg,throwing_frisby,running,534,400,0.0020751953125,"S,T","해변, 사람이 작고 손의 원반이 작음",True
+110,s40_a44f36fddc6d2973b589,throwing_frisby_073.jpg,throwing_frisby,running,500,639,0.0,V,,False
+111,s40_e067c1dfd1e1b4d07fa1,throwing_frisby_087.jpg,throwing_frisby,running,500,400,0.0006103515625,V,,False
+112,s40_f813c1e841f1fa6c27d9,throwing_frisby_165.jpg,throwing_frisby,running,600,801,0.000244140625,T,원반이 작고 몸에 일부 가려짐,True
+113,s40_23feade6967c882d1b3e,throwing_frisby_072.jpg,throwing_frisby,shooting_an_arrow,534,400,0.3228759765625,"T,M","숲속 여러 명, 원반이 작아 거의 안 보임",True
