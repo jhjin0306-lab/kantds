@@ -1,20 +1,37 @@
 [project]
-name = "exe-3"
+name = "active-dic"
 version = "0.1.0"
 description = "Add your description here"
 readme = "README.md"
-authors = [
-    { name = "jin", email = "jhjin0306@gmail.com" }
-]
 requires-python = ">=3.14"
 dependencies = [
-    "ipykernel>=7.3.0",
-    "pandas>=3.0.5",
+    "beautifulsoup4>=4.15.0",
+    "ipykernel>=7.4.0",
+    "matplotlib>=3.11.2",
+    "numpy>=2.5.5",
+    "openai>=3.61.0",
+    "opencv-python>=5.1.0.95",
+    "openpyxl>=3.1.5",
+    "pandas>=3.1.2",
+    "pillow>=13.0.0",
+    "python-dotenv>=1.2.4",
+    "requests>=2.34.2",
+    "scikit-image>=0.26.0",
+    "scikit-learn>=1.9.1",
+    "scipy>=1.18.1",
+    "seaborn>=0.13.2",
+    "statsmodels>=0.15.0",
+    "streamlit>=1.67.0",
+    "torch==2.10.0",
+    "torchvision==0.25.0",
+    "tqdm>=4.70.1",
+    "ultralytics>=8.4.226",
 ]
+[[tool.uv.index]]
+name = "pytorch"
+url = "https://download.pytorch.org/whl/cu128"
+explicit = true
 
-[project.scripts]
-exe-3 = "exe_3:main"
-
-[build-system]
-requires = ["uv_build>=0.12.5,<0.13.0"]
-build-backend = "uv_build"
+[tool.uv.sources]
+torch = { index = "pytorch" }
+torchvision = { index = "pytorch" }
